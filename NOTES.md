@@ -347,3 +347,19 @@ The user supplied the 17-page service manual (not committed; the user's copy).
 - 2026-11-04: SSP-550 1.7.1 adds the user's requested option "dry conv" (dry path through the same converter rate,
   bit depth and 48 kHz anti-alias response; off by default, bit-identical to 1.7.0 when off; verified aligned to the
   sample with the converted wet path). Emphasis clipping waits for run 11's 10 kHz level series.
+
+## 2026-11-30: pre-run-11 checks (interface, MIDI, loops)
+- **USB Midi was unplugged** (not listed in Audio MIDI Setup at all); once plugged in, `RSP-550-probe.command`
+  (new, read-only) found the unit on "USB Midi", device 0, and read all 160 programs (backup 20261130-090720).
+- **Unit loop** outputs 3/4 -> RSP-550 -> inputs 7/8: LOOP OK. The Mac copy of `RSP-550-loopcheck.command` still
+  recorded on 5/6 (the faulty input); replaced with the repo copy (7/8).
+- **Calibration loop** output 7 -> input 1 (cable 7/8 -> 1/2). Dead at first: MIO Console sends a host channel to an
+  analog output only through a strip's Direct Out (Host 3/4 had Analog 3/4; Host 7/8 had none), and input 1 was Inst,
+  muted, To Host Post. The owner set Host 7/8 Direct Out -> Analog 7/8, in 1 Line +4 unmuted Pre: 1, in 2 Pre: 2.
+  Then 7 -> 1 and 8 -> 2 both arrive at -23.0 dBFS for a -20 dBFS tone, no crosstalk (`RSP-550-calcheck.command`).
+  loopcheck's "floor below the unit's own hiss" FAIL on input 2 (-109.3 dBFS) is that heuristic meeting a clean
+  interface loop, not a fault. Run 11 uses CAL_OUT=7, CAL_IN=1.
+- **The unit's serial: Z051627** (devices/rsp550/NOTES.md).
+- New launchers: `LIO-8-outputs-tone.command` (each output pair in turn, prints which inputs hear it),
+  `LIO-8-out12-tone.command`. Lesson: when a loop reads nothing at all, check the console's output routing (direct
+  outs) and the input's mode / mute / pre-post before the cables.

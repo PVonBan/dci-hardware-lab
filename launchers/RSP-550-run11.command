@@ -5,7 +5,7 @@
 # (both empty = no calibration loop this run; Claude fills them in once you say which pair is patched).
 # Your part: answer the >>> prompts (two batch loads in the first 20 minutes, the restore at the end). About 4 hours.
 # Log: ~/Downloads/RSP-550/lab/run11-log.txt
-CAL_OUT=""; CAL_IN=""
+CAL_OUT="7"; CAL_IN="1"   # interface output 7 -> input 1 (LIO-8, MIO Console: Host 7/8 direct out to Analog 7/8, in 1 Line +4 Pre), 2026-11-30
 set -uo pipefail
 LAB="$HOME/Downloads/RSP-550/lab"
 WORK="$HOME/Library/Caches/DCI-RSP550-lab"
