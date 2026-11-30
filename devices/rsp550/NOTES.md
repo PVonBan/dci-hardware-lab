@@ -1,5 +1,9 @@
 # Roland RSP-550: device notes
 
+- **The user's unit:** serial **Z051627** (owner, 2026-11-30). The Service Notes switch the anti-alias module at
+  ZC62949 / ZC62950 (AFL89F 20000D1 before, 22000D1 from); this serial's prefix (Z0) is not the one the notes use (ZC),
+  so which module it has is not settled by the number: run 11's sweeps show the band edge.
+
 ## MIDI and SysEx
 
 - **Identity:** Roland 0x41, model 0x38, device ID 0 (MIDI ch 1). Port "USB Midi".
