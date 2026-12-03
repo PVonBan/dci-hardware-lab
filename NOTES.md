@@ -363,3 +363,11 @@ The user supplied the 17-page service manual (not committed; the user's copy).
 - New launchers: `LIO-8-outputs-tone.command` (each output pair in turn, prints which inputs hear it),
   `LIO-8-out12-tone.command`. Lesson: when a loop reads nothing at all, check the console's output routing (direct
   outs) and the input's mode / mute / pre-post before the cables.
+
+## 2026-12-03: pre-run-11 recheck
+- MIO Console routing unchanged; USB Midi online; probe read all 160 programs (backup 20261203-120954).
+- Unit loop 3/4 -> RSP-550 -> 7/8 first came back with L/R crossed (left tone on in 8, right on in 7); the owner
+  re-patched and it passed the right way round (left -23.3, right -28.7 dBFS). Left silence floor now -70 dBFS
+  (was -85 on 11/30): watch for hum on input 7.
+- Calibration loop 7 -> 1 dead today (input 1 only noise, about -89 dBFS with dropouts) while 8 -> 2 reads -23.0 dBFS:
+  run 11's calibration loop moved to CAL_OUT=8, CAL_IN=2 (one channel is all it needs).
