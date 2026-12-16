@@ -395,3 +395,20 @@ The user supplied the 17-page service manual (not committed; the user's copy).
   channel whose own peak reaches the ceiling. A phaser's rate is read from the deepest notch's track on the periodic
   noise (or the dips of a steady 1 kHz tone), not from a short sweep.
 
+
+## 2026-12-16 evening: run 11b (whole bank 101-126 again; `launchers/RSP-550-run11b.command`)
+- **Why**: run 11's whole-bank lines 101-126 recorded its test batches. Slots 101-126 are not repeats of 1-26: in the
+  2026-10-18 backup each is its program with Rev Lvl 100 / Dir Lvl 0 (bytes 0x2B / 0x2C; 107 and 124 also 0x30), i.e.
+  the factory's wet-only reverbs, the clean decay data.
+- **How**: run4 mode with every bank file empty (`run5/empty.syx` as restore and batches): program changes only, no
+  Bulk Load, the end prompts answered by the launcher (`printf 'done\n\n\n' |`; "restored: 0 of 0" is expected). Plan =
+  one Z reference + plan11 lines 366-420, written next to plan11 (the runner reads `run11/stim/`). The launcher sets
+  ~/actions-runner/MAC-BUSY (priority 1) for the run and waits for a running Mac job first.
+- **Run**: first try 5:58 PM ET stopped in the loop check with "audio stalled" (interface callbacks never ran; nothing
+  else was wrong); the retry at 6:01 PM passed (LOOP OK, left silence -93.7 dBFS: the run-11 hum on input 7 is gone).
+  56 lines + 2 retakes in 32.4 min, exit 0, no faults; Vocal Plate 1 * and String Hall * sweeps clipped the interface
+  and were retaken 10 dB lower. Calibration 8 -> 2: 1124 samples, +0.06 dB at start and end (as run 11).
+  Captures: `capture/run11b/` on the Mac.
+- **Lesson**: a "stalled" loop check right after another app used the interface is worth one retry before touching
+  cables. A priority-1 hold makes queued Mac jobs give up as HELD after their gate limit (one Recorder 8 test run did;
+  it was re-run at 6:33 PM).
