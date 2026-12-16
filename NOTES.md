@@ -371,3 +371,27 @@ The user supplied the 17-page service manual (not committed; the user's copy).
   (was -85 on 11/30): watch for hum on input 7.
 - Calibration loop 7 -> 1 dead today (input 1 only noise, about -89 dBFS with dropouts) while 8 -> 2 reads -23.0 dBFS:
   run 11's calibration loop moved to CAL_OUT=8, CAL_IN=2 (one channel is all it needs).
+
+## 2026-12-16: run 11 read (SSP-550 1.7.5; `analysis/run11/`)
+- **The run**: 444 takes in 320 min of captures (564 min with the batch loads and the restore), exit 0, slots 101-128
+  restored. Loop check PASS both returns. Calibration loop 8 -> 2: 1124 samples, +0.07 dB at the start, +0.06 at the end.
+- **Calibration holds**: returns 7/8 latency 1133 (Large Hall 1 reference), raw level of the same impulses within 0.2 dB
+  of run 10. Input 7 still hums at about -69 dBFS (loop check silence): it shows in the low bands of quiet takes.
+- **Runner lessons**: (1) the return-sag guard fires on a program's own L/R balance change (Ambience at the std tone step,
+  8.4 dB at 14.2 s in every take; phaser / flanger sweeps): a flag that repeats at the same time in the retake is the
+  program, not the cable; compare the retake (they null at -45 dB) before believing it. (2) The whole-bank lines 101-126
+  ran while the test batches still sat in slots 101-128, so they recorded the test programs: the battery of a bank must
+  run after the restore, or skip the slots a batch occupies.
+- **Findings** (details: dci-effects SSP550 MODEL_DECISIONS M32-M38): one program EQ for every path (Ambience +-6 and
+  the Wide Chorus bands follow the delay path's shapes within 0.02-0.09 dB rms / ~0.5 dB); every delay-path step's corner
+  measured; the Ambience effect path is 7-12 dB too quiet above 400 Hz in the plug-in; no input emphasis clip (each
+  output word clips by itself at about full scale); the rotary is level-independent on the unit (the 5 dB quiet-clip
+  difference does not reproduce) but the plug-in loses 8 dB of bass at the fast speed; the plug-in's phaser LFO runs about
+  8x fast (Light Phaser: unit period ~1.8 s, ours 4.6 Hz); Multi 4 (Rhodes Phaser) partly sums its inputs; the vocoder
+  gates impulses out and its band balance differs by up to 6-7 dB.
+- **Method notes**: an EQ step is read as setting / flat on the same program (the ambience is time-invariant, so the
+  ratio is exact; a modulated chorus needs the music takes' long-term spectrum instead of the sweep). A clip point is
+  read per channel: an input-side clip shows on both channels at the same input, an output-side one only on the
+  channel whose own peak reaches the ceiling. A phaser's rate is read from the deepest notch's track on the periodic
+  noise (or the dips of a steady 1 kHz tone), not from a short sweep.
+
