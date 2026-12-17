@@ -1,0 +1,47 @@
+Z	1	wav:labimp	Reference (drift): Large Hall 1
+A	101	std	Drum Ambience: Edge only (Edge Mix 100, Amb Mix 0, Amb Dir Lvl 0)
+A	101	wav:levser	Drum Ambience: Edge only (Edge Mix 100, Amb Mix 0, Amb Dir Lvl 0)
+A	101	wav:antiphase	Drum Ambience: Edge only (Edge Mix 100, Amb Mix 0, Amb Dir Lvl 0)
+A	102	std	Drum Ambience: Edge Mix 100, Amb Mix 0, Amb Dir Lvl 100
+A	102	wav:levser	Drum Ambience: Edge Mix 100, Amb Mix 0, Amb Dir Lvl 100
+A	103	std	Drum Ambience with Edge Mix 0 (else factory)
+A	103	wav:levser	Drum Ambience with Edge Mix 0 (else factory)
+A	103	wav:antiphase	Drum Ambience with Edge Mix 0 (else factory)
+A	104	std	Drum Ambience direct only (Edge Mix 0, Amb Mix 0)
+A	104	wav:levser	Drum Ambience direct only (Edge Mix 0, Amb Mix 0)
+A	105	std	Drum Ambience with the EQ flat (else factory)
+A	105	wav:levser	Drum Ambience with the EQ flat (else factory)
+A	106	wav:levser	Drum Ambience Edge only, Edge Sens 0
+A	107	wav:levser	Drum Ambience Edge only, Edge Sens 25
+A	108	wav:levser	Drum Ambience Edge only, Edge Sens 50
+A	109	wav:levser	Drum Ambience Edge only, Edge Sens 100
+A	110	wav:levser	Drum Ambience Edge only, Edge Rel 0
+A	111	wav:levser	Drum Ambience Edge only, Edge Rel 50
+A	112	wav:levser	Drum Ambience Edge only, Edge Rel 100
+A	113	wav:levser	Ambience effect only, EQ flat (as run 11 A118): level series and anti-phase
+Z	1	wav:labimp	Reference (drift): Large Hall 1
+A	113	wav:antiphase	Ambience effect only, EQ flat (as run 11 A118): level series and anti-phase
+A	114	std	Ambience effect only, EQ flat, Amb ER Lvl 0
+A	115	std	Ambience effect only, EQ flat, Amb ER Lvl 100
+A	116	std	Jazz Club: Edge only
+A	116	wav:levser	Jazz Club: Edge only
+A	117	std	Live Sound: Edge only
+A	117	wav:levser	Live Sound: Edge only
+C	101	wav:phlong	Light Phaser at Rate 1 (rate law)
+C	102	wav:phlong	Light Phaser at Rate 5 (rate law)
+C	103	wav:phlong	Light Phaser at Rate 10 (rate law)
+C	104	wav:phlong	Light Phaser at Rate 20 (rate law)
+C	105	wav:pnoise	Light Phaser at Rate 30 (rate law)
+C	106	wav:pnoise	Light Phaser at Rate 46 (rate law)
+C	107	wav:pnoise	Light Phaser at Rate 60 (rate law)
+C	108	wav:pnoise	Light Phaser at Rate 70 (rate law)
+C	109	wav:pnoise	Light Phaser at Rate 85 (rate law)
+C	110	wav:pnoise	Light Phaser at Rate 100 (rate law)
+C	111	wav:pnoise	Light Phaser Depth 0 (depth law; Rate 46)
+C	112	wav:pnoise	Light Phaser Depth 25 (depth law; Rate 46)
+C	113	wav:pnoise	Light Phaser Depth 100 (depth law; Rate 46)
+Z	1	wav:labimp	Reference (drift): Large Hall 1
+C	114	std	Light Phaser Depth 0, Manual 0 (static notches)
+C	115	std	Light Phaser Depth 0, Manual 50 (static notches)
+C	116	std	Light Phaser Depth 0, Manual 100 (static notches)
+Z	1	wav:labimp	Reference (drift): Large Hall 1

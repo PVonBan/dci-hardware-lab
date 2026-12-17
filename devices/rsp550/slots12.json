@@ -1,0 +1,243 @@
+{
+ "A101": {
+  "source": 35,
+  "what": "Drum Ambience: Edge only (Edge Mix 100, Amb Mix 0, Amb Dir Lvl 0)",
+  "kinds": [
+   "std",
+   "wav:levser",
+   "wav:antiphase"
+  ]
+ },
+ "A102": {
+  "source": 35,
+  "what": "Drum Ambience: Edge Mix 100, Amb Mix 0, Amb Dir Lvl 100",
+  "kinds": [
+   "std",
+   "wav:levser"
+  ]
+ },
+ "A103": {
+  "source": 35,
+  "what": "Drum Ambience with Edge Mix 0 (else factory)",
+  "kinds": [
+   "std",
+   "wav:levser",
+   "wav:antiphase"
+  ]
+ },
+ "A104": {
+  "source": 35,
+  "what": "Drum Ambience direct only (Edge Mix 0, Amb Mix 0)",
+  "kinds": [
+   "std",
+   "wav:levser"
+  ]
+ },
+ "A105": {
+  "source": 35,
+  "what": "Drum Ambience with the EQ flat (else factory)",
+  "kinds": [
+   "std",
+   "wav:levser"
+  ]
+ },
+ "A106": {
+  "source": 35,
+  "what": "Drum Ambience Edge only, Edge Sens 0",
+  "kinds": [
+   "wav:levser"
+  ]
+ },
+ "A107": {
+  "source": 35,
+  "what": "Drum Ambience Edge only, Edge Sens 25",
+  "kinds": [
+   "wav:levser"
+  ]
+ },
+ "A108": {
+  "source": 35,
+  "what": "Drum Ambience Edge only, Edge Sens 50",
+  "kinds": [
+   "wav:levser"
+  ]
+ },
+ "A109": {
+  "source": 35,
+  "what": "Drum Ambience Edge only, Edge Sens 100",
+  "kinds": [
+   "wav:levser"
+  ]
+ },
+ "A110": {
+  "source": 35,
+  "what": "Drum Ambience Edge only, Edge Rel 0",
+  "kinds": [
+   "wav:levser"
+  ]
+ },
+ "A111": {
+  "source": 35,
+  "what": "Drum Ambience Edge only, Edge Rel 50",
+  "kinds": [
+   "wav:levser"
+  ]
+ },
+ "A112": {
+  "source": 35,
+  "what": "Drum Ambience Edge only, Edge Rel 100",
+  "kinds": [
+   "wav:levser"
+  ]
+ },
+ "A113": {
+  "source": 35,
+  "what": "Ambience effect only, EQ flat (as run 11 A118): level series and anti-phase",
+  "kinds": [
+   "wav:levser",
+   "wav:antiphase"
+  ]
+ },
+ "A114": {
+  "source": 35,
+  "what": "Ambience effect only, EQ flat, Amb ER Lvl 0",
+  "kinds": [
+   "std"
+  ]
+ },
+ "A115": {
+  "source": 35,
+  "what": "Ambience effect only, EQ flat, Amb ER Lvl 100",
+  "kinds": [
+   "std"
+  ]
+ },
+ "A116": {
+  "source": 36,
+  "what": "Jazz Club: Edge only",
+  "kinds": [
+   "std",
+   "wav:levser"
+  ]
+ },
+ "A117": {
+  "source": 37,
+  "what": "Live Sound: Edge only",
+  "kinds": [
+   "std",
+   "wav:levser"
+  ]
+ },
+ "C101": {
+  "source": 70,
+  "what": "Light Phaser at Rate 1 (rate law)",
+  "kinds": [
+   "wav:phlong"
+  ]
+ },
+ "C102": {
+  "source": 70,
+  "what": "Light Phaser at Rate 5 (rate law)",
+  "kinds": [
+   "wav:phlong"
+  ]
+ },
+ "C103": {
+  "source": 70,
+  "what": "Light Phaser at Rate 10 (rate law)",
+  "kinds": [
+   "wav:phlong"
+  ]
+ },
+ "C104": {
+  "source": 70,
+  "what": "Light Phaser at Rate 20 (rate law)",
+  "kinds": [
+   "wav:phlong"
+  ]
+ },
+ "C105": {
+  "source": 70,
+  "what": "Light Phaser at Rate 30 (rate law)",
+  "kinds": [
+   "wav:pnoise"
+  ]
+ },
+ "C106": {
+  "source": 70,
+  "what": "Light Phaser at Rate 46 (rate law)",
+  "kinds": [
+   "wav:pnoise"
+  ]
+ },
+ "C107": {
+  "source": 70,
+  "what": "Light Phaser at Rate 60 (rate law)",
+  "kinds": [
+   "wav:pnoise"
+  ]
+ },
+ "C108": {
+  "source": 70,
+  "what": "Light Phaser at Rate 70 (rate law)",
+  "kinds": [
+   "wav:pnoise"
+  ]
+ },
+ "C109": {
+  "source": 70,
+  "what": "Light Phaser at Rate 85 (rate law)",
+  "kinds": [
+   "wav:pnoise"
+  ]
+ },
+ "C110": {
+  "source": 70,
+  "what": "Light Phaser at Rate 100 (rate law)",
+  "kinds": [
+   "wav:pnoise"
+  ]
+ },
+ "C111": {
+  "source": 70,
+  "what": "Light Phaser Depth 0 (depth law; Rate 46)",
+  "kinds": [
+   "wav:pnoise"
+  ]
+ },
+ "C112": {
+  "source": 70,
+  "what": "Light Phaser Depth 25 (depth law; Rate 46)",
+  "kinds": [
+   "wav:pnoise"
+  ]
+ },
+ "C113": {
+  "source": 70,
+  "what": "Light Phaser Depth 100 (depth law; Rate 46)",
+  "kinds": [
+   "wav:pnoise"
+  ]
+ },
+ "C114": {
+  "source": 70,
+  "what": "Light Phaser Depth 0, Manual 0 (static notches)",
+  "kinds": [
+   "std"
+  ]
+ },
+ "C115": {
+  "source": 70,
+  "what": "Light Phaser Depth 0, Manual 50 (static notches)",
+  "kinds": [
+   "std"
+  ]
+ },
+ "C116": {
+  "source": 70,
+  "what": "Light Phaser Depth 0, Manual 100 (static notches)",
+  "kinds": [
+   "std"
+  ]
+ }
+}

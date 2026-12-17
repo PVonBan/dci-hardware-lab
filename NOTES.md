@@ -412,3 +412,14 @@ The user supplied the 17-page service manual (not committed; the user's copy).
 - **Lesson**: a "stalled" loop check right after another app used the interface is worth one retry before touching
   cables. A priority-1 hold makes queued Mac jobs give up as HELD after their gate limit (one Recorder 8 test run did;
   it was re-run at 6:33 PM).
+
+## 2026-12-17: run 12 planned (owner 4:54 AM ET: "Put them on run 12 and hold 1.8 until 12 is completed")
+- **Why**: SSP-550 1.8.0 (tested, branch `ssp550/1.8.0`) holds for M34's open part: Drum Ambience's Edge + EQ path
+  (3 dB low on the sweep, ~7 dB on noise, its level-dependent gain, the burst fall, the anti-phase level).
+- **Content** (`devices/rsp550/make_run12.py`, 47 lines, 17 + 16 test programs, ~24 min of captures): batch A = Edge only,
+  Edge + direct, Edge off, direct only, EQ flat, Edge Sens 0/25/50/100 and Rel 0/50/100 (Edge only, level series +
+  bursts), the effect-only Ambience on the level series and anti-phase noise, Amb ER Lvl 0/100, Jazz Club and Live
+  Sound Edge only (Jazz Club's Edge block switched on: the factory program has it off); batch C = Light Phaser at Rate
+  1-100 (slow rates on a new 30 s periodic noise, `phlong`), Depth 0/25/100, Manual 0/50/100 at Depth 0.
+- Launcher `launchers/RSP-550-run12.command` (waits for a Mac job, closes Recorder 8, holds the Mac as 11b); the files
+  go to the Mac's `~/Downloads/RSP-550/lab/run12/` (plan12, tests12A / C, stim/ = run 11's stimuli + phlong).
