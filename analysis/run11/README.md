@@ -12,3 +12,10 @@ phaser, vocoder. Results: dci-effects `effects/SSP550/analysis/MODEL_DECISIONS.m
 `common.py` loads a capture with the loop latency (1133) and return gains (L -4.1, R -4.6 dB) removed; `tf.py` the
 std stimulus's sweep response, `tf2.py` the -12 dBFS sweep's, `lev.py` tone level / residual / harmonic lines, `rbj.py`
 RBJ shelf and peak responses for the EQ fits, `modmap.py` a time-band gain map for modulated programs.
+
+## 1.8.0 fits (2026-12-17)
+Scripts that set or checked SSP-550 1.8.0 (MODEL_DECISIONS "1.8.0" section). They render through an SSP550Test built
+with `#define SSP_TUNE_SHAPE 1` at the top of Effects.cpp (environment variables T_* override the fitted constants):
+`m33.py` (EQ steps), `ph.py` / `ph2.py` (phaser rate from the sweep's level envelope), `rot.py` / `rot2.py` (rotary music
+bands, tone levels and spread), `voc.py` / `vocfit.py` (vocoder octaves, impulse gate, band fit), `amb.py`-`amb4.py`,
+`ambfit*.py` (Ambience refit on A118; factory 35-37; level series; anti-phase).
