@@ -16,3 +16,6 @@ h (one clock for all impulses, held-out test), j (full band, pink and long tones
 - The left return sagged in several run-10 takes (up to 10 dB within one take): use the right side's level, or the unsagged repeats.
 - Effect-only takes usable as Convolver responses, 30-50 dB of clean decay, true stereo from impL / impR: Large Hall 1, Large Hall 2,
   Medium Hall 2, Large Room, Small Room, Warm Plate, Bright Plate, Heaven.
+- `ts.py`: the eight true-stereo factory responses for DCI Convolver (impL / impR, left return repaired against an unsagged mono repeat).
+  Look at every file's decay per path: two of eight first drafts had a wrong low-frequency tail that the numbers did not show
+  (a rumble in the recording; a slope fitted on noise).
