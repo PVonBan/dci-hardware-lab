@@ -19,3 +19,14 @@ h (one clock for all impulses, held-out test), j (full band, pink and long tones
 - `ts.py`: the eight true-stereo factory responses for DCI Convolver (impL / impR, left return repaired against an unsagged mono repeat).
   Look at every file's decay per path: two of eight first drafts had a wrong low-frequency tail that the numbers did not show
   (a rumble in the recording; a slope fitted on noise).
+
+## The structure, solved (2027-01-01 1:40 PM ET, for DCI Convolver 0.6.0)
+Side = still + its own copy + the OTHER side's copy through a first-order low cut. All three at one level (fitted: 1.007 and 0.992 of the
+still part). Low cut 688 Hz. The copies lose a little top (0.106 of the middle sample on each neighbour: -0.9 dB at 8 kHz, -3.3 dB at 16 kHz,
+what straight-line reads do on average). The recorder's right side is 0.488 samples early: with that undone no path filters are needed.
+- Held out (fitted on strikes 1 2 4, read on 3): **-16.9 dB, 60 Hz-18 kHz**; -20.9 dB in 1-4 kHz. Free filters of 33 taps on every path: -18.5 / -19.2.
+  The same script with the earlier general shape (0.5 / 0.43 / 0.21, no low cut) on the Depth-0 take: -1.4 dB.
+- A Mod Depth 0 take already holds the copies (left = 2 S_L + c S_R). `drift.py` takes them out: the response for a Motion stage of your own.
+- `motionfit.py` (the fit; runs on the Mac through dci-recorder8 `mac-run.sh`, numpy in a temporary venv), `compare.py` (a render of the plug-in
+  against the recording), `model_vs_plugin.py` (the plug-in against the fitted model: -33.4 dB).
+- **SSP-550's next 0.x**: this is the stage to put after the loops.
