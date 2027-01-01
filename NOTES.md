@@ -423,3 +423,8 @@ The user supplied the 17-page service manual (not committed; the user's copy).
   1-100 (slow rates on a new 30 s periodic noise, `phlong`), Depth 0/25/100, Manual 0/50/100 at Depth 0.
 - Launcher `launchers/RSP-550-run12.command` (waits for a Mac job, closes Recorder 8, holds the Mac as 11b); the files
   go to the Mac's `~/Downloads/RSP-550/lab/run12/` (plan12, tests12A / C, stim/ = run 11's stimuli + phlong).
+
+## Mod Reverb from the run 10 / 11 takes (2027-01-01, no session)
+- A modulated reverb can be a still impulse plus a motion stage: compare its repeats with a Depth-0 take first. Correlation that
+  stays level along the tail = the motion is outside the loops; falling = inside. Details: `analysis/modreverb/README.md`.
+- For every modulated program of the next unit, record the same program with the depth at 0. It made this possible.
